@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行产物
+*.md.bak
+/tmp/
+
+# 编辑器
+.DS_Store
+.idea/
+.vscode/
+
+# 敏感文件
+*.key
+*.pem
+.env
